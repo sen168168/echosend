@@ -5,7 +5,7 @@ Wrote this small Python script so I could send files to my Telegram chat straigh
 
 ## Setup
 
-Clone the repo into `~/Echosend` and install `requests`.
+Clone the repo into `~/echosend` and install `requests`.
 
 ```bash
 python3 -m pip install requests
@@ -21,7 +21,7 @@ export TG_CHAT_ID="your-chat-id"
 To use `echosend` command from any folder, add this line to `~/.bashrc`.
 
 ```bash
-alias echosend='python3 "$HOME/Echosend/send.py"'
+alias echosend='python3 "~/echosend/send.py"'
 ```
 
 Reload the bash with `source ~/.bashrc`. Put the two `export` lines to `~/.bashrc` so you run the command on new terminals too.
