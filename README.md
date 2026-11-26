@@ -24,7 +24,7 @@ To use `echosend` command from any folder, add this line to `~/.bashrc`.
 alias echosend='python3 "~/echosend/send.py"'
 ```
 
-Reload the bash with `source ~/.bashrc`. Put the two `export` lines to `~/.bashrc` so you run the command on new terminals too.
+Reload the bash with `source ~/.bashrc`. Put the two `export` lines to `~/.bashrc` so you run the command on new terminals.  
 
 ## Usage
 
